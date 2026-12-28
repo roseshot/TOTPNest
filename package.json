@@ -23,20 +23,20 @@
     "test:e2e": "npm run build && playwright test"
   },
   "dependencies": {
-    "hono": "5.0.3",
+    "hono": "5.0.5",
     "jsqr": "1.4.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261216.1",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.3.1",
+    "@vitejs/plugin-react": "6.4.0",
     "typescript": "7.1.2",
-    "vite": "8.4.4",
+    "vite": "8.4.6",
     "vitest": "5.1.2",
-    "wrangler": "4.176.0",
+    "wrangler": "4.177.0",
     "@playwright/test": "1.66.1",
     "jsonc-parser": "3.3.1"
   }
